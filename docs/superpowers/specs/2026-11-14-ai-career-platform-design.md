@@ -6,7 +6,7 @@
 - 课程：人工智能实践
 - 交付周期：2 周以内
 - 参考：`AI赋能职业发展和面试指导产品.docx`
-- 代码仓库：https://github.com/yu1gg/task1.git
+- 代码仓库：[hzh1014/ai-career-platform](https://github.com/hzh1014/ai-career-platform)
 
 ## 1. 背景与目标
 

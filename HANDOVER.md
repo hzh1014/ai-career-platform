@@ -5,13 +5,13 @@
 - P1–P4 功能代码已完成；真实 DeepSeek / SiliconFlow 联调尚未完成。
 - 本次全量回归：222 passed、717 warnings、53.55 秒；阶段历史证据见 `docs/p4-verification.md`。
 - P5 公网部署、10 位真人用户和课程提交物尚未完成。
-- 仓库：<https://github.com/yu1gg/task1.git>。
-- 已恢复远端 Git 历史，目标分支 `p1-foundation`；本轮功能提交与推送以 `git log` 及交付消息为准。
+- 当前仓库为 [hzh1014/ai-career-platform](https://github.com/hzh1014/ai-career-platform)，默认分支为 `main`。
+- 已恢复远端 Git 历史，本轮功能提交与推送以 `git log` 及交付消息为准。
 - 不根据旧文档推断远端 SHA、PR、合并情况或 `main` 内容。
 
 ## 本次交付新增内容
 
-相对已有 P1 基础版本，本次提交集中补齐 P2–P4；分支名仍为 `p1-foundation`，不代表只包含 P1。
+本次交付在当时的 `p1-foundation` 分支上补齐了 P2–P4 功能。
 
 - **P2 简历**：新增学生简历生成、编辑、A4 预览、DOCX 下载与浏览器打印 PDF；AI 摘选真实资料，服务器校验来源并回填原文。
 - **P3 逐题语音面试**：新增录音/上传、音频校验与转码、ASR/TTS、题目及追问、评分报告、后台任务与刷新恢复；补充旧库迁移脚本。

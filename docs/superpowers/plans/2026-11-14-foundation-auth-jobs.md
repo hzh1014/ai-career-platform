@@ -203,7 +203,7 @@ pytest
 
 ## 远程仓库
 
-origin 已配置为 https://github.com/yu1gg/task1.git。首次推送前先确认本地提交内容。
+origin 已配置为 https://github.com/hzh1014/ai-career-platform.git。首次推送前先确认本地提交内容。
 ```
 
 Install dependencies:
@@ -597,7 +597,7 @@ Run:
 ```bash
 git init
 git branch -M main
-git remote add origin https://github.com/yu1gg/task1.git
+git remote add origin https://github.com/hzh1014/ai-career-platform.git
 git add .gitignore .env.example requirements.txt pytest.ini README.md app tests docs
 git commit -m "chore: bootstrap FastAPI app with health check and landing page"
 ```
@@ -5467,7 +5467,7 @@ pytest
 
 ## 远程仓库
 
-origin 已配置为 https://github.com/yu1gg/task1.git。首次推送前先确认本地提交内容。
+origin 已配置为 https://github.com/hzh1014/ai-career-platform.git。首次推送前先确认本地提交内容。
 ```
 
 - [ ] **Step 9: Run the tests to verify they pass**
